@@ -32,6 +32,61 @@
             transform: translateY(-5px);
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
         }
+
+        /* --- Skills Section --- */
+        .skill-card {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(160deg, #1F2937 0%, #172033 100%);
+            border: 1px solid rgba(34, 211, 238, 0.12);
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .skill-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(120px circle at 50% 0%, rgba(34, 211, 238, 0.15), transparent 70%);
+            opacity: 0;
+            transition: opacity 0.35s ease;
+        }
+        .skill-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            border-color: rgba(34, 211, 238, 0.5);
+            box-shadow: 0 15px 30px -10px rgba(34, 211, 238, 0.25);
+        }
+        .skill-card:hover::before {
+            opacity: 1;
+        }
+        .skill-icon-wrap {
+            width: 64px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 1rem;
+            margin: 0 auto 1rem auto;
+            background: linear-gradient(135deg, rgba(34, 211, 238, 0.15), rgba(34, 211, 238, 0.02));
+            border: 1px solid rgba(34, 211, 238, 0.2);
+            transition: transform 0.35s ease, background 0.35s ease;
+        }
+        .skill-card:hover .skill-icon-wrap {
+            transform: rotate(-6deg) scale(1.1);
+            background: linear-gradient(135deg, rgba(34, 211, 238, 0.3), rgba(34, 211, 238, 0.05));
+        }
+        .skill-icon-wrap i {
+            font-size: 1.75rem;
+            background: linear-gradient(135deg, #22d3ee, #67e8f9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .skill-name {
+            position: relative;
+            z-index: 1;
+            font-weight: 600;
+            color: #e5e7eb;
+            letter-spacing: 0.01em;
+        }
     </style>
 
     <script>
@@ -209,39 +264,40 @@
 
         <!-- Skills Section -->
         <section id="skills" class="mb-20 pt-16">
-            <h2 class="text-3xl font-bold mb-8 text-center text-white">Skills & Abilities</h2>
-            <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-3 gap-6">
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fab fa-python text-primary text-4xl mb-2"></i>
-                    <p>Python, Java, C++</p>
+            <h2 class="text-3xl font-bold mb-2 text-center text-white">Skills & Abilities</h2>
+            <p class="text-text-secondary text-center mb-12 max-w-xl mx-auto">Tools and technologies I use to turn ideas into working products.</p>
+            <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-5">
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fab fa-python"></i></div>
+                    <p class="skill-name">Python, Java, C++</p>
                 </div>
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fab fa-html5 text-primary text-4xl mb-2"></i>
-                    <p>HTML5 & CSS3</p>
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fab fa-html5"></i></div>
+                    <p class="skill-name">HTML5 & CSS3</p>
                 </div>
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fas fa-database text-primary text-4xl mb-2"></i>
-                    <p>Pandas & NumPy</p>
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fas fa-database"></i></div>
+                    <p class="skill-name">Pandas & NumPy</p>
                 </div>
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fas fa-chart-pie text-primary text-4xl mb-2"></i>
-                    <p>Streamlit & Power BI</p>
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fas fa-chart-pie"></i></div>
+                    <p class="skill-name">Streamlit & Power BI</p>
                 </div>
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fas fa-server text-primary text-4xl mb-2"></i>
-                    <p>SQL Server</p>
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fas fa-server"></i></div>
+                    <p class="skill-name">SQL Server</p>
                 </div>
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fas fa-puzzle-piece text-primary text-4xl mb-2"></i>
-                    <p>Problem Solving</p>
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fas fa-puzzle-piece"></i></div>
+                    <p class="skill-name">Problem Solving</p>
                 </div>
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fas fa-lightbulb text-primary text-4xl mb-2"></i>
-                    <p>Logical Thinking</p>
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fas fa-lightbulb"></i></div>
+                    <p class="skill-name">Logical Thinking</p>
                 </div>
-                <div class="bg-surface rounded-lg p-4 text-center card-hover">
-                    <i class="fas fa-users text-primary text-4xl mb-2"></i>
-                    <p>Team Collaboration</p>
+                <div class="skill-card rounded-2xl p-6 text-center">
+                    <div class="skill-icon-wrap"><i class="fas fa-users"></i></div>
+                    <p class="skill-name">Team Collaboration</p>
                 </div>
             </div>
         </section>
