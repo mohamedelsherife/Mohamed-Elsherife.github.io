@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mohamed Ramy Elsherife, software engineering student</title>
   <meta name="description" content="Portfolio of Mohamed Ramy Elsherife, a software engineering student at LIMU in Benghazi, Libya. Laravel web applications, Docker, Terraform and Azure.">
-  <meta name="theme-color" content="#f8fafc">
+  <meta name="theme-color" content="#070b14">
   <link rel="canonical" href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mohamed Ramy Elsherife, software engineering student">
@@ -21,8 +21,12 @@
   <script src="assets/js/ScrollTrigger.min.js" defer></script>
   <script src="assets/js/lenis.min.js" defer></script>
   <script src="main.js" defer></script>
+  <script src="assets/js/space.js" defer></script>
 </head>
 <body data-lenis-prevent-keyboard>
+  <canvas id="space" aria-hidden="true"></canvas>
+  <p id="home-label" aria-hidden="true">Benghazi</p>
+
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="header" id="header">
@@ -50,12 +54,14 @@
           <a class="link" href="mailto:mohammedelsherife@gmail.com">mohammedelsherife@gmail.com</a>
         </div>
       </div>
-      <img class="hero__photo" src="assets/img/mohamed.webp" srcset="assets/img/mohamed-400.webp 400w, assets/img/mohamed.webp 800w" sizes="(max-width: 640px) min(100vw - 40px, 400px), (max-width: 1100px) 34vw, 400px" width="800" height="1000" alt="Portrait of Mohamed Ramy Elsherife" fetchpriority="high">
+      <div class="hero__window">
+        <img class="hero__photo" src="assets/img/mohamed.webp" srcset="assets/img/mohamed-400.webp 400w, assets/img/mohamed.webp 800w" sizes="(max-width: 640px) min(100vw - 40px, 400px), (max-width: 1100px) 34vw, 400px" width="800" height="1000" alt="Portrait of Mohamed Ramy Elsherife" fetchpriority="high">
+      </div>
     </section>
 
     <section class="about container" id="about" aria-labelledby="about-h">
-      <h2 id="about-h">About</h2>
       <div class="about__text">
+        <h2 id="about-h">About</h2>
         <p class="lead">I study software engineering at the Libyan International Medical University, and most of what I build is web applications in Laravel.</p>
         <p>I like practical problems and code that is tested before it ships. My largest project has 134 automated tests. In 2026 I also started on cloud and DevOps work, using Docker, Terraform and Azure.</p>
         <p>My goal is to work as a software engineer.</p>
@@ -74,41 +80,46 @@
       </div>
     </section>
 
-    <section class="projects container" id="projects" aria-labelledby="projects-h">
-      <h2 id="projects-h">Selected projects</h2>
+    <section class="projects" id="projects" aria-labelledby="projects-h">
+      <h2 class="container" id="projects-h">Selected projects</h2>
 
-      <article class="feature">
-        <a class="shot" href="https://github.com/mohamedelsherife/Movie-rating-website" tabindex="-1" aria-hidden="true"><img src="assets/img/cinerate.webp" srcset="assets/img/cinerate-800.webp 800w, assets/img/cinerate.webp 1600w" sizes="(max-width: 1296px) 92vw, 1200px" width="1600" height="1300" loading="lazy" alt=""></a>
-        <div class="feature__text">
-          <div>
+      <article class="flight">
+        <div class="flight__stage container">
+          <a class="shot" href="https://github.com/mohamedelsherife/Movie-rating-website" tabindex="-1" aria-hidden="true"><img src="assets/img/cinerate.webp" srcset="assets/img/cinerate-800.webp 800w, assets/img/cinerate.webp 1600w" sizes="(max-width: 1000px) 92vw, 60vw" width="1600" height="1300" loading="lazy" alt=""></a>
+          <div class="flight__text">
             <h3>CineRate</h3>
             <p class="tech">Laravel, MySQL, Tailwind CSS</p>
-          </div>
-          <div>
             <p>A website for rating movies and TV series. Members sign up by email or Google, score titles from 1 to 10 and write reviews. An admin panel manages the catalogue and moderates comments. I built all of it, with 134 automated tests.</p>
             <a class="link" href="https://github.com/mohamedelsherife/Movie-rating-website">See the CineRate code</a>
           </div>
         </div>
       </article>
 
-      <div class="pair">
-        <article>
-          <a class="shot" href="https://github.com/mohamedelsherife/university-portal-starter" tabindex="-1" aria-hidden="true"><img src="assets/img/university-portal.webp" srcset="assets/img/university-portal-800.webp 800w, assets/img/university-portal.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="1138" loading="lazy" alt=""></a>
-          <h3>University Portal</h3>
-          <p class="tech">Laravel, Blade, Bootstrap</p>
-          <p>A portal for managing a university’s departments, students, courses, professors and enrollments. Built by a team of three on a Laravel starter project. I made the shared interface components and the department pages.</p>
-          <a class="link" href="https://github.com/mohamedelsherife/university-portal-starter">See the University Portal code</a>
-        </article>
-        <article>
-          <a class="shot" href="https://github.com/mohamedelsherife/FitPulse" tabindex="-1" aria-hidden="true"><img src="assets/img/fitpulse.webp" srcset="assets/img/fitpulse-800.webp 800w, assets/img/fitpulse.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="1138" loading="lazy" alt=""></a>
-          <h3>FitPulse</h3>
-          <p class="tech">HTML, CSS, JavaScript, Bootstrap</p>
-          <p>A website for a gym called Vortex, with workout programs, trainer booking, membership plans and a BMI calculator. Team project.</p>
-          <a class="link" href="https://github.com/mohamedelsherife/FitPulse">See the FitPulse code</a>
-        </article>
-      </div>
+      <article class="flight">
+        <div class="flight__stage container">
+          <a class="shot" href="https://github.com/mohamedelsherife/university-portal-starter" tabindex="-1" aria-hidden="true"><img src="assets/img/university-portal.webp" srcset="assets/img/university-portal-800.webp 800w, assets/img/university-portal.webp 1400w" sizes="(max-width: 1000px) 92vw, 60vw" width="1400" height="1138" loading="lazy" alt=""></a>
+          <div class="flight__text">
+            <h3>University Portal</h3>
+            <p class="tech">Laravel, Blade, Bootstrap</p>
+            <p>A portal for managing a university’s departments, students, courses, professors and enrollments. Built by a team of three on a Laravel starter project. I made the shared interface components and the department pages.</p>
+            <a class="link" href="https://github.com/mohamedelsherife/university-portal-starter">See the University Portal code</a>
+          </div>
+        </div>
+      </article>
 
-      <div class="pair pair--text">
+      <article class="flight">
+        <div class="flight__stage container">
+          <a class="shot" href="https://github.com/mohamedelsherife/FitPulse" tabindex="-1" aria-hidden="true"><img src="assets/img/fitpulse.webp" srcset="assets/img/fitpulse-800.webp 800w, assets/img/fitpulse.webp 1400w" sizes="(max-width: 1000px) 92vw, 60vw" width="1400" height="1138" loading="lazy" alt=""></a>
+          <div class="flight__text">
+            <h3>FitPulse</h3>
+            <p class="tech">HTML, CSS, JavaScript, Bootstrap</p>
+            <p>A website for a gym called Vortex, with workout programs, trainer booking, membership plans and a BMI calculator. Team project.</p>
+            <a class="link" href="https://github.com/mohamedelsherife/FitPulse">See the FitPulse code</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="pair container">
         <article>
           <h3>CloudScale</h3>
           <p class="tech">Docker, Kubernetes, Terraform, GitHub Actions, Azure</p>
@@ -123,7 +134,7 @@
         </article>
       </div>
 
-      <div class="others">
+      <div class="others container">
         <h3>Other projects</h3>
         <ul>
           <li><a href="https://github.com/mohamedelsherife/DevOpsHub">DevOpsHub</a><span>Two Node.js apps sharing a Redis database, run with Docker Compose. Built by two students.</span></li>
@@ -165,6 +176,7 @@
       <div class="contact__row">
         <p>© 2026 Mohamed Ramy Elsherife</p>
         <ul>
+          <li><button type="button" id="pause" aria-pressed="false">Pause motion</button></li>
           <li><button type="button" id="copy" aria-live="polite">Copy email</button></li>
           <li><a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/">LinkedIn</a></li>
           <li><a href="https://github.com/mohamedelsherife">GitHub</a></li>
