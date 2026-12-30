@@ -1,0 +1,5 @@
+# Installed packages (restore with: npm install)
+node_modules/
+
+# Local backup of the 2025 page
+archive/
