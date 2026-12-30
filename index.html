@@ -17,9 +17,12 @@
   <link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="assets/js/gsap.min.js" defer></script>
+  <script src="assets/js/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/lenis.min.js" defer></script>
   <script src="main.js" defer></script>
 </head>
-<body>
+<body data-lenis-prevent-keyboard>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="header" id="header">
@@ -75,7 +78,7 @@
       <h2 id="projects-h">Selected projects</h2>
 
       <article class="feature">
-        <a class="shot" href="https://github.com/mohamedelsherife/Movie-rating-website" tabindex="-1" aria-hidden="true"><img src="assets/img/cinerate.webp" srcset="assets/img/cinerate-800.webp 800w, assets/img/cinerate.webp 1600w" sizes="(max-width: 1296px) 92vw, 1200px" width="1600" height="1000" loading="lazy" alt=""></a>
+        <a class="shot" href="https://github.com/mohamedelsherife/Movie-rating-website" tabindex="-1" aria-hidden="true"><img src="assets/img/cinerate.webp" srcset="assets/img/cinerate-800.webp 800w, assets/img/cinerate.webp 1600w" sizes="(max-width: 1296px) 92vw, 1200px" width="1600" height="1300" loading="lazy" alt=""></a>
         <div class="feature__text">
           <div>
             <h3>CineRate</h3>
@@ -90,39 +93,40 @@
 
       <div class="pair">
         <article>
-          <a class="shot" href="https://github.com/mohamedelsherife/university-portal-starter" tabindex="-1" aria-hidden="true"><img src="assets/img/university-portal.webp" srcset="assets/img/university-portal-800.webp 800w, assets/img/university-portal.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="875" loading="lazy" alt=""></a>
+          <a class="shot" href="https://github.com/mohamedelsherife/university-portal-starter" tabindex="-1" aria-hidden="true"><img src="assets/img/university-portal.webp" srcset="assets/img/university-portal-800.webp 800w, assets/img/university-portal.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="1138" loading="lazy" alt=""></a>
           <h3>University Portal</h3>
           <p class="tech">Laravel, Blade, Bootstrap</p>
           <p>A portal for managing a university’s departments, students, courses, professors and enrollments. Built by a team of three on a Laravel starter project. I made the shared interface components and the department pages.</p>
           <a class="link" href="https://github.com/mohamedelsherife/university-portal-starter">See the University Portal code</a>
         </article>
         <article>
-          <a class="shot" href="https://github.com/mohamedelsherife/cloudscale-final" tabindex="-1" aria-hidden="true"><img src="assets/img/cloudscale.webp" srcset="assets/img/cloudscale-800.webp 800w, assets/img/cloudscale.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="875" loading="lazy" alt=""></a>
+          <a class="shot" href="https://github.com/mohamedelsherife/FitPulse" tabindex="-1" aria-hidden="true"><img src="assets/img/fitpulse.webp" srcset="assets/img/fitpulse-800.webp 800w, assets/img/fitpulse.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="1138" loading="lazy" alt=""></a>
+          <h3>FitPulse</h3>
+          <p class="tech">HTML, CSS, JavaScript, Bootstrap</p>
+          <p>A website for a gym called Vortex, with workout programs, trainer booking, membership plans and a BMI calculator. Team project.</p>
+          <a class="link" href="https://github.com/mohamedelsherife/FitPulse">See the FitPulse code</a>
+        </article>
+      </div>
+
+      <div class="pair pair--text">
+        <article>
           <h3>CloudScale</h3>
           <p class="tech">Docker, Kubernetes, Terraform, GitHub Actions, Azure</p>
           <p>A pipeline that tests a Node.js app, waits for approval and deploys it to Azure Kubernetes. Built by a team of three. I wrote the web app, its health check and the Dockerfile.</p>
           <a class="link" href="https://github.com/mohamedelsherife/cloudscale-final">See the CloudScale code</a>
         </article>
-      </div>
-
-      <article class="census">
-        <div class="census__text">
+        <article>
           <h3>1954 Census Digitization</h3>
           <p class="tech">Python, OpenCV, Tesseract</p>
           <p>A team of three is turning scanned Arabic census pages from 1954 into data. I wrote the scripts that straighten and clean each page and read the printed headings. It is still in progress, and recognition is not accurate yet.</p>
           <a class="link" href="https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version">See the census code</a>
-        </div>
-        <div class="census__images">
-          <img src="assets/img/census-scan.webp" width="980" height="322" loading="lazy" alt="Printed headings of a 1954 Arabic census form, as scanned">
-          <img src="assets/img/census-clean.webp" width="1400" height="460" loading="lazy" alt="The same headings after cleaning, in crisp black on white">
-        </div>
-      </article>
+        </article>
+      </div>
 
       <div class="others">
         <h3>Other projects</h3>
         <ul>
           <li><a href="https://github.com/mohamedelsherife/DevOpsHub">DevOpsHub</a><span>Two Node.js apps sharing a Redis database, run with Docker Compose. Built by two students.</span></li>
-          <li><a href="https://github.com/mohamedelsherife/FitPulse">FitPulse</a><span>A gym website with a BMI calculator, in Bootstrap. Team project.</span></li>
           <li><a href="https://github.com/mohamedelsherife/streamlitgithub">Titanic Data App</a><span>Data cleaning and charts in Streamlit and Pandas.</span></li>
         </ul>
       </div>
