@@ -1,377 +1,172 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mohamed Elsherife - Software Engineer Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- ⬇️ ضع اسم ملف صورتك الشخصية هنا بدلاً من 'profile.png' -->
-    <link rel="icon" href="profile.png" type="image/png" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        /* Particles.js Background Style */
-        #particles-js {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: -1;
-        }
-
-        /* Smooth transition for hover effects */
-        .card-hover {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .card-hover:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        /* --- Skills Section --- */
-        .skill-card {
-            position: relative;
-            overflow: hidden;
-            background: linear-gradient(160deg, #1F2937 0%, #172033 100%);
-            border: 1px solid rgba(34, 211, 238, 0.12);
-            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
-        }
-        .skill-card::before {
-            content: "";
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(120px circle at 50% 0%, rgba(34, 211, 238, 0.15), transparent 70%);
-            opacity: 0;
-            transition: opacity 0.35s ease;
-        }
-        .skill-card:hover {
-            transform: translateY(-8px) scale(1.03);
-            border-color: rgba(34, 211, 238, 0.5);
-            box-shadow: 0 15px 30px -10px rgba(34, 211, 238, 0.25);
-        }
-        .skill-card:hover::before {
-            opacity: 1;
-        }
-        .skill-icon-wrap {
-            width: 64px;
-            height: 64px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 1rem;
-            margin: 0 auto 1rem auto;
-            background: linear-gradient(135deg, rgba(34, 211, 238, 0.15), rgba(34, 211, 238, 0.02));
-            border: 1px solid rgba(34, 211, 238, 0.2);
-            transition: transform 0.35s ease, background 0.35s ease;
-        }
-        .skill-card:hover .skill-icon-wrap {
-            transform: rotate(-6deg) scale(1.1);
-            background: linear-gradient(135deg, rgba(34, 211, 238, 0.3), rgba(34, 211, 238, 0.05));
-        }
-        .skill-icon-wrap i {
-            font-size: 1.75rem;
-            background: linear-gradient(135deg, #22d3ee, #67e8f9);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-        }
-        .skill-name {
-            position: relative;
-            z-index: 1;
-            font-weight: 600;
-            color: #e5e7eb;
-            letter-spacing: 0.01em;
-        }
-    </style>
-
-    <script>
-        // --- Tailwind CSS Custom Configuration ---
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'background': '#111827',
-                        'surface': '#1F2937',   
-                        'primary': '#22d3ee',   
-                        'text-main': '#d1d5db', 
-                        'text-secondary': '#9ca3af',
-                    },
-                    fontFamily: {
-                        'poppins': ['Poppins', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Ramy Elsherife, software engineering student</title>
+  <meta name="description" content="Portfolio of Mohamed Ramy Elsherife, a software engineering student at LIMU in Benghazi, Libya. Laravel web applications, Docker, Terraform and Azure.">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohamed Ramy Elsherife, software engineering student">
+  <meta property="og:description" content="Laravel web applications, with Docker and Azure to run them.">
+  <meta property="og:url" content="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/">
+  <meta property="og:image" content="https://mohamedelsherife.github.io/Mohamed-Elsherife.github.io/assets/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
 </head>
-<body class="bg-background text-text-main font-poppins">
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Particles Background -->
-    <div id="particles-js"></div>
+  <header class="header" id="header">
+    <div class="container header__row">
+      <a class="header__name" href="#top">Mohamed Elsherife</a>
+      <button class="header__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#background">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Navbar -->
-    <nav class="fixed w-full bg-surface/80 backdrop-blur-md shadow-lg z-50">
-        <div class="container mx-auto px-4">
-            <div class="flex justify-between items-center py-4">
-                <a href="#" class="text-2xl font-bold text-primary">ME</a>
-                <div class="hidden md:flex space-x-8">
-                    <a href="#about" class="hover:text-primary transition-colors">About</a>
-                    <a href="#experience" class="hover:text-primary transition-colors">Experience</a>
-                    <a href="#projects" class="hover:text-primary transition-colors">Projects</a>
-                    <a href="#skills" class="hover:text-primary transition-colors">Skills</a>
-                    <a href="#education" class="hover:text-primary transition-colors">Education</a>
-                </div>
-                <button id="menu-btn" class="md:hidden text-gray-300 hover:text-primary">
-                    <i class="fas fa-bars text-xl"></i>
-                </button>
-            </div>
-            <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-8 mt-3 mb-4 text-center">
-                <a href="#about" class="hover:text-primary transition-colors">About</a>
-                <a href="#experience" class="hover:text-primary transition-colors">Experience</a>
-                <a href="#projects" class="hover:text-primary transition-colors">Projects</a>
-                <a href="#skills" class="hover:text-primary transition-colors">Skills</a>
-                <a href="#education" class="hover:text-primary transition-colors">Education</a>
-            </div>
+  <main id="main">
+    <section class="hero container" id="top">
+      <div class="hero__text">
+        <p class="hero__role">Software engineering student</p>
+        <h1><span><span class="word">Mohamed</span> <span class="word">Ramy</span></span> <span class="word">Elsherife</span></h1>
+        <p class="hero__intro">I build web applications with Laravel, and I’m learning to deploy them with Docker and Azure. Based in Benghazi, Libya.</p>
+        <div class="hero__actions">
+          <a class="button" href="#projects">See the projects</a>
+          <a class="link" href="mailto:mohammedelsherife@gmail.com">mohammedelsherife@gmail.com</a>
         </div>
-    </nav>
+      </div>
+      <img class="hero__photo" src="assets/img/mohamed.webp" srcset="assets/img/mohamed-400.webp 400w, assets/img/mohamed.webp 800w" sizes="(max-width: 640px) min(100vw - 40px, 400px), (max-width: 1100px) 34vw, 400px" width="800" height="1000" alt="Portrait of Mohamed Ramy Elsherife" fetchpriority="high">
+    </section>
 
-    <!-- Hero Section -->
-    <header id="hero" class="pt-32 pb-16 bg-gradient-to-br from-background to-surface text-white">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row items-center justify-between">
-                <div class="md:w-1/2 text-center md:text-left">
-                    <h1 class="text-5xl font-bold mb-4">Mohamed Elsherife</h1>
-                    <p class="text-xl mb-8 text-primary">Software Engineer (Undergraduate Student)</p>
-                    <div class="flex flex-wrap gap-4 justify-center md:justify-start">
-                        <a href="mailto:mohammedelsherife@gmail.com" class="bg-primary text-background px-6 py-2 rounded-full font-semibold hover:bg-cyan-300 transition-colors">
-                            <i class="fas fa-envelope mr-2"></i>Email Me
-                        </a>
-                        <!-- ✅ تم إضافة رابط LinkedIn -->
-                        <a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/" target="_blank" class="bg-surface text-white px-6 py-2 rounded-full hover:bg-gray-700 transition-colors">
-                            <i class="fab fa-linkedin mr-2"></i>LinkedIn
-                        </a>
-                        <!-- ✅ تم إضافة رابط GitHub -->
-                        <a href="https://github.com/mohamedelsherife" target="_blank" class="bg-surface text-white px-6 py-2 rounded-full hover:bg-gray-700 transition-colors">
-                            <i class="fab fa-github mr-2"></i>GitHub
-                        </a>
-                    </div>
-                </div>
-                <div class="md:w-1/2 mt-12 md:mt-0">
-                    <!-- ⬇️ ضع اسم ملف صورتك الشخصية هنا بدلاً من 'profile.png' -->
-                    <img src="profile.jpg" alt="Mohamed Elsherife" class="w-64 h-64 rounded-full border-4 border-primary shadow-lg mx-auto"/>
-                </div>
-            </div>
+    <section class="about container" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <div class="about__text">
+        <p class="lead">I study software engineering at the Libyan International Medical University, and most of what I build is web applications in Laravel.</p>
+        <p>I like practical problems and code that is tested before it ships. My largest project has 134 automated tests. In 2026 I also started on cloud and DevOps work, using Docker, Terraform and Azure.</p>
+        <p>My goal is to work as a software engineer.</p>
+      </div>
+    </section>
+
+    <section class="skills" id="skills" aria-labelledby="skills-h">
+      <div class="container">
+        <h2 id="skills-h">Technical skills</h2>
+        <div class="skills__groups">
+          <div><h3>Languages</h3><ul><li>PHP</li><li>Python</li><li>JavaScript</li><li>Java</li><li>C++</li></ul></div>
+          <div><h3>Web</h3><ul><li>Laravel</li><li>HTML and CSS</li><li>Bootstrap</li></ul></div>
+          <div><h3>Data</h3><ul><li>SQL Server</li><li>Pandas and NumPy</li><li>Streamlit</li><li>Power BI</li></ul></div>
+          <div><h3>Cloud and tools</h3><ul><li>Docker</li><li>Terraform</li><li>Azure</li><li>GitHub Actions</li><li>Git</li></ul></div>
         </div>
-    </header>
+      </div>
+    </section>
 
-    <main class="container mx-auto px-4 py-8">
-        <!-- About Me Section -->
-        <section id="about" class="mb-20 pt-16">
-            <h2 class="text-3xl font-bold mb-12 text-center text-white">About Me</h2>
-            <div class="max-w-4xl mx-auto bg-surface rounded-2xl shadow-lg p-8 card-hover">
-                <p class="text-text-secondary leading-relaxed text-center text-lg">
-                    I am a motivated Software Engineering student with hands-on experience in Python, Streamlit, and data visualization. My passion lies in building dashboards, chatbots, and data-driven applications to deliver impactful business solutions and turn complex data into clear stories.
-                </p>
-            </div>
-        </section>
+    <section class="projects container" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Selected projects</h2>
 
-        <!-- Experience Section -->
-        <section id="experience" class="mb-20 pt-16">
-            <h2 class="text-3xl font-bold mb-8 text-center text-white">Experience</h2>
-            <div class="max-w-3xl mx-auto space-y-8">
-                <div class="bg-surface rounded-xl shadow-lg p-8 card-hover">
-                    <div class="flex items-start gap-4">
-                        <div class="w-16 h-16 bg-background rounded-lg flex items-center justify-center flex-shrink-0">
-                            <i class="fas fa-briefcase text-primary text-2xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-semibold text-white">Tatweer Research intern</h3>
-                            <p class="text-text-secondary mb-4">August 2025 – September 2025</p>
-                            <ul class="list-disc list-inside text-text-secondary space-y-2">
-                                <li>Completed training on the fundamentals of Python programming.</li>
-                                <li>Built an Amazon dashboard that improved data visualization and decision-making.</li>
-                                <li>Cleaned and preprocessed the Titanic dataset.</li>
-                                <li>Built a custom chatbot for Arriada - Group Store.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <!-- Projects Section -->
-        <section id="projects" class="mb-20 pt-16">
-            <h2 class="text-3xl font-bold mb-12 text-center text-white">Featured Projects</h2>
-            <div class="max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-surface rounded-xl shadow-lg p-6 flex flex-col card-hover">
-                    <h3 class="text-xl font-semibold text-white mb-2">FitPulse (VORTEX Gym Website)</h3>
-                    <p class="text-text-secondary mb-4 flex-grow">A responsive gym website with workout programs, trainer booking, membership plans, and a BMI calculator. Built the site-wide layout (header, footer, page navigation) and the BMI Calculator page.</p>
-                    <div class="flex flex-wrap gap-2 mb-4">
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">HTML5</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">CSS3</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">JavaScript</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Bootstrap 5</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Chart.js</span>
-                    </div>
-                    <a href="https://github.com/mohamedelsherife/FitPulse" target="_blank" class="text-primary hover:text-cyan-300 transition-colors text-sm font-semibold inline-flex items-center gap-1 mt-auto">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-                <div class="bg-surface rounded-xl shadow-lg p-6 flex flex-col card-hover">
-                    <h3 class="text-xl font-semibold text-white mb-2">University Portal</h3>
-                    <p class="text-text-secondary mb-4 flex-grow">A full CRUD Laravel system for managing departments, students, courses, and enrollments. Built the core UI (layout, navbar, reusable Blade components) and the Department Management module.</p>
-                    <div class="flex flex-wrap gap-2 mb-4">
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Laravel</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Blade</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">PHP</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">MySQL</span>
-                    </div>
-                    <a href="https://github.com/mohamedelsherife/university-portal-starter" target="_blank" class="text-primary hover:text-cyan-300 transition-colors text-sm font-semibold inline-flex items-center gap-1 mt-auto">
-                        <i class="fab fa-github"></i> View Repository
-                    </a>
-                </div>
-                <div class="bg-surface rounded-xl shadow-lg p-6 flex flex-col card-hover">
-                    <h3 class="text-xl font-semibold text-white mb-2">Interactive Titanic Dashboard</h3>
-                    <p class="text-text-secondary mb-4 flex-grow">A web app to explore the Titanic dataset with interactive filters and visualizations.</p>
-                    <div class="flex flex-wrap gap-2 mb-4">
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Streamlit</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Pandas</span>
-                    </div>
-                </div>
-                <div class="bg-surface rounded-xl shadow-lg p-6 flex flex-col card-hover">
-                    <h3 class="text-xl font-semibold text-white mb-2">Data Cleaning Web Page</h3>
-                    <p class="text-text-secondary mb-4 flex-grow">A dedicated Streamlit page for cleaning and preprocessing the Titanic dataset.</p>
-                     <div class="flex flex-wrap gap-2 mb-4">
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Streamlit</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">NumPy</span>
-                    </div>
-                </div>
-                <div class="bg-surface rounded-xl shadow-lg p-6 flex flex-col card-hover">
-                    <h3 class="text-xl font-semibold text-white mb-2">Custom Chatbot</h3>
-                    <p class="text-text-secondary mb-4 flex-grow">A custom chatbot built for Arriada - Group Store to handle customer queries.</p>
-                     <div class="flex flex-wrap gap-2 mb-4">
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">Python</span>
-                        <span class="px-3 py-1 bg-primary/10 text-primary rounded-full text-sm">NLP</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="mb-20 pt-16">
-            <h2 class="text-3xl font-bold mb-2 text-center text-white">Skills & Abilities</h2>
-            <p class="text-text-secondary text-center mb-12 max-w-xl mx-auto">Tools and technologies I use to turn ideas into working products.</p>
-            <div class="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-5">
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fab fa-python"></i></div>
-                    <p class="skill-name">Python, Java, C++</p>
-                </div>
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fab fa-html5"></i></div>
-                    <p class="skill-name">HTML5 & CSS3</p>
-                </div>
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fas fa-database"></i></div>
-                    <p class="skill-name">Pandas & NumPy</p>
-                </div>
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fas fa-chart-pie"></i></div>
-                    <p class="skill-name">Streamlit & Power BI</p>
-                </div>
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fas fa-server"></i></div>
-                    <p class="skill-name">SQL Server</p>
-                </div>
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fas fa-puzzle-piece"></i></div>
-                    <p class="skill-name">Problem Solving</p>
-                </div>
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fas fa-lightbulb"></i></div>
-                    <p class="skill-name">Logical Thinking</p>
-                </div>
-                <div class="skill-card rounded-2xl p-6 text-center">
-                    <div class="skill-icon-wrap"><i class="fas fa-users"></i></div>
-                    <p class="skill-name">Team Collaboration</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education" class="mb-20 pt-16">
-            <h2 class="text-3xl font-bold mb-8 text-center text-white">Education</h2>
-            <div class="max-w-3xl mx-auto bg-surface rounded-xl shadow-lg overflow-hidden card-hover">
-                <div class="p-8">
-                    <div class="flex items-center gap-4 mb-4">
-                        <div class="w-16 h-16 bg-background rounded-lg flex items-center justify-center">
-                            <i class="fas fa-graduation-cap text-primary text-2xl"></i>
-                        </div>
-                        <div>
-                            <h3 class="text-xl font-semibold text-white">Software Engineering</h3>
-                            <p class="text-text-secondary">Libyan International Medical University</p>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-2 gap-4 mt-4">
-                        <div class="bg-background rounded-lg p-4 text-center">
-                            <p class="text-sm text-text-secondary">GPA</p>
-                            <p class="text-2xl font-semibold text-white">3.91</p>
-                        </div>
-                        <div class="bg-background rounded-lg p-4 text-center">
-                            <p class="text-sm text-text-secondary">Expected Graduation</p>
-                            <p class="text-2xl font-semibold text-white">2027</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="bg-surface text-white py-6">
-        <div class="container mx-auto px-4 text-center">
-            <p class="mb-4 text-text-secondary">© 2025 Mohamed Elsherife. Built with passion.</p>
-            <div class="flex justify-center space-x-6">
-                 <a href="mailto:mohammedelsherife@gmail.com" class="text-gray-400 hover:text-primary transition-colors">
-                    <i class="fas fa-envelope text-xl"></i>
-                </a>
-                 <!-- ✅ تم إضافة رابط LinkedIn -->
-                <a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/" class="text-gray-400 hover:text-primary transition-colors">
-                    <i class="fab fa-linkedin text-xl"></i>
-                </a>
-                <!-- ✅ تم إضافة رابط GitHub -->
-                <a href="https://github.com/mohamedelsherife" class="text-gray-400 hover:text-primary transition-colors">
-                    <i class="fab fa-github text-xl"></i>
-                </a>
-            </div>
+      <article class="feature">
+        <a class="shot" href="https://github.com/mohamedelsherife/Movie-rating-website" tabindex="-1" aria-hidden="true"><img src="assets/img/cinerate.webp" srcset="assets/img/cinerate-800.webp 800w, assets/img/cinerate.webp 1600w" sizes="(max-width: 1296px) 92vw, 1200px" width="1600" height="1000" loading="lazy" alt=""></a>
+        <div class="feature__text">
+          <div>
+            <h3>CineRate</h3>
+            <p class="tech">Laravel, MySQL, Tailwind CSS</p>
+          </div>
+          <div>
+            <p>A website for rating movies and TV series. Members sign up by email or Google, score titles from 1 to 10 and write reviews. An admin panel manages the catalogue and moderates comments. I built all of it, with 134 automated tests.</p>
+            <a class="link" href="https://github.com/mohamedelsherife/Movie-rating-website">See the CineRate code</a>
+          </div>
         </div>
-    </footer>
+      </article>
 
-    <script>
-        // --- Particles.js Configuration ---
-        particlesJS("particles-js", {
-            "particles": { "number": { "value": 60, "density": { "enable": true, "value_area": 800 } }, "color": { "value": "#22d3ee" }, "shape": { "type": "circle" }, "opacity": { "value": 0.3, "random": true }, "size": { "value": 3, "random": true }, "line_linked": { "enable": true, "distance": 150, "color": "#22d3ee", "opacity": 0.2, "width": 1 }, "move": { "enable": true, "speed": 2, "direction": "none", "out_mode": "out" } },
-            "interactivity": { "detect_on": "canvas", "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": true, "mode": "push" }, "resize": true }, "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 0.5 } }, "push": { "particles_nb": 4 } } },
-            "retina_detect": true
-        });
+      <div class="pair">
+        <article>
+          <a class="shot" href="https://github.com/mohamedelsherife/university-portal-starter" tabindex="-1" aria-hidden="true"><img src="assets/img/university-portal.webp" srcset="assets/img/university-portal-800.webp 800w, assets/img/university-portal.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="875" loading="lazy" alt=""></a>
+          <h3>University Portal</h3>
+          <p class="tech">Laravel, Blade, Bootstrap</p>
+          <p>A portal for managing a university’s departments, students, courses, professors and enrollments. Built by a team of three on a Laravel starter project. I made the shared interface components and the department pages.</p>
+          <a class="link" href="https://github.com/mohamedelsherife/university-portal-starter">See the University Portal code</a>
+        </article>
+        <article>
+          <a class="shot" href="https://github.com/mohamedelsherife/cloudscale-final" tabindex="-1" aria-hidden="true"><img src="assets/img/cloudscale.webp" srcset="assets/img/cloudscale-800.webp 800w, assets/img/cloudscale.webp 1400w" sizes="(max-width: 800px) 92vw, 570px" width="1400" height="875" loading="lazy" alt=""></a>
+          <h3>CloudScale</h3>
+          <p class="tech">Docker, Kubernetes, Terraform, GitHub Actions, Azure</p>
+          <p>A pipeline that tests a Node.js app, waits for approval and deploys it to Azure Kubernetes. Built by a team of three. I wrote the web app, its health check and the Dockerfile.</p>
+          <a class="link" href="https://github.com/mohamedelsherife/cloudscale-final">See the CloudScale code</a>
+        </article>
+      </div>
 
-        // --- Smooth Scroll & Mobile Menu ---
-        document.addEventListener("DOMContentLoaded", function () {
-            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-                anchor.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
-                });
-            });
+      <article class="census">
+        <div class="census__text">
+          <h3>1954 Census Digitization</h3>
+          <p class="tech">Python, OpenCV, Tesseract</p>
+          <p>A team of three is turning scanned Arabic census pages from 1954 into data. I wrote the scripts that straighten and clean each page and read the printed headings. It is still in progress, and recognition is not accurate yet.</p>
+          <a class="link" href="https://github.com/mohamedelsherife/1954-Census-Digitization-Project-second-version">See the census code</a>
+        </div>
+        <div class="census__images">
+          <img src="assets/img/census-scan.webp" width="980" height="322" loading="lazy" alt="Printed headings of a 1954 Arabic census form, as scanned">
+          <img src="assets/img/census-clean.webp" width="1400" height="460" loading="lazy" alt="The same headings after cleaning, in crisp black on white">
+        </div>
+      </article>
 
-            const menuBtn = document.getElementById('menu-btn');
-            const mobileMenu = document.getElementById('mobile-menu');
-            menuBtn.addEventListener('click', function () { mobileMenu.classList.toggle('hidden'); });
-        });
-    </script>
+      <div class="others">
+        <h3>Other projects</h3>
+        <ul>
+          <li><a href="https://github.com/mohamedelsherife/DevOpsHub">DevOpsHub</a><span>Two Node.js apps sharing a Redis database, run with Docker Compose. Built by two students.</span></li>
+          <li><a href="https://github.com/mohamedelsherife/FitPulse">FitPulse</a><span>A gym website with a BMI calculator, in Bootstrap. Team project.</span></li>
+          <li><a href="https://github.com/mohamedelsherife/streamlitgithub">Titanic Data App</a><span>Data cleaning and charts in Streamlit and Pandas.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="background" id="background" aria-labelledby="background-h">
+      <div class="container">
+        <h2 id="background-h">Education and experience</h2>
+        <ol>
+          <li>
+            <p class="when">Graduating 2027</p>
+            <div>
+              <h3>Software Engineering</h3>
+              <p class="where">Libyan International Medical University, Benghazi</p>
+              <p>GPA 3.91</p>
+            </div>
+          </li>
+          <li>
+            <p class="when">August to September 2025</p>
+            <div>
+              <h3>Intern</h3>
+              <p class="where">Tatweer Research</p>
+              <p>Trained in Python, cleaned and explored datasets, and built an Amazon data dashboard. Also built an Arabic customer service chatbot for Arriada Group, a Libyan electronics retailer.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="container">
+      <h2>Contact Mohamed</h2>
+      <p>Email is the best way to reach me, about a role, an internship or a project.</p>
+      <p class="contact__mail"><a href="mailto:mohammedelsherife@gmail.com">mohammedelsherife@gmail.com</a></p>
+      <div class="contact__row">
+        <p>© 2026 Mohamed Ramy Elsherife</p>
+        <ul>
+          <li><button type="button" id="copy" aria-live="polite">Copy email</button></li>
+          <li><a href="https://www.linkedin.com/in/mohamed-elsherife-6574ab384/">LinkedIn</a></li>
+          <li><a href="https://github.com/mohamedelsherife">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
 </body>
-
 </html>
